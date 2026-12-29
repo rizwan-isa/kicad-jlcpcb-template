@@ -8,13 +8,16 @@ on:
 jobs:
   export:
     runs-on: ubuntu-latest
-    container: kicad/kicad:9.0
+    container:
+      image: kicad/kicad:9.0
+      # The default image user cannot write GitHub Actions runner files.
+      options: --user root
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Export template project
         run: python3 scripts/export_jlcpcb.py template --out production
       - name: Upload production package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: jlcpcb-production
           path: production/
