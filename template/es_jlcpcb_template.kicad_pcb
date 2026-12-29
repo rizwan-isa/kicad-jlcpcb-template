@@ -151,7 +151,7 @@
 	(footprint "es_branding:ES_Logo"
 		(layer "F.Cu")
 		(uuid "39a8f241-0e41-423a-b0d9-f1a3eb536c86")
-		(at 150 94)
+		(at 150 98)
 		(property "Reference" "ESLOGO_F"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -9247,7 +9247,7 @@
 	(footprint "es_branding:ES_Logo"
 		(layer "B.Cu")
 		(uuid "39a8f241-0e41-423a-b0d9-f1a3eb536c86")
-		(at 150 94 180)
+		(at 150 98 180)
 		(property "Reference" "ESLOGO_B"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -17996,17 +17996,6 @@
 		(layer "Edge.Cuts")
 		(uuid "a1f767c7-3c84-4d03-b19d-86dfc32dd296")
 	)
-	(gr_text "Rizwan Isa"
-		(at 150 101.6 0)
-		(layer "F.SilkS")
-		(uuid "41079449-6edf-4ae1-b059-84301c8c5887")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.28)
-			)
-		)
-	)
 	(gr_text "${PROJECTNAME}  Rev A"
 		(at 150 131 0)
 		(layer "F.SilkS")
@@ -18019,7 +18008,7 @@
 		)
 	)
 	(gr_text "Engineering Services"
-		(at 150 104.6 0)
+		(at 150 105.17 0)
 		(layer "F.SilkS")
 		(uuid "d2d6a29d-d341-48cb-b4e5-223f3fa9560d")
 		(effects
@@ -18030,25 +18019,13 @@
 		)
 	)
 	(gr_text "Engineering Services"
-		(at 150 104.6 0)
+		(at 150 105.17 0)
 		(layer "B.SilkS")
 		(uuid "5f23f2b2-0905-4c37-8548-342ac5b8df0d")
 		(effects
 			(font
 				(size 1.3 1.3)
 				(thickness 0.2)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "Rizwan Isa"
-		(at 150 101.6 0)
-		(layer "B.SilkS")
-		(uuid "665059cb-b1f3-4961-8468-df9c8da26db5")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.28)
 			)
 			(justify mirror)
 		)

@@ -9,7 +9,7 @@
 		(date "")
 		(rev "A")
 		(company "Engineering Services")
-		(comment 1 "Designed by Rizwan Isa")
+		(comment 1 "Engineering Services")
 		(comment 2 "Add an LCSC field to every part for the JLCPCB BOM")
 	)
 	(lib_symbols

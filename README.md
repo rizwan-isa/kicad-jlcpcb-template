@@ -60,7 +60,7 @@ See [docs/stackups-and-rules.md](docs/stackups-and-rules.md) for the stackups, n
 
 ## Silkscreen branding
 
-The template board carries the Engineering Services logo, "Rizwan Isa" and "Engineering Services" in the middle of both the top and bottom silkscreen, clear of the mounting holes. They are placeholders: move them to open space on your own board, or delete them.
+The template board carries the Engineering Services logo and "Engineering Services" text, centred in the middle of both the top and bottom silkscreen, clear of the mounting holes. They are placeholders: move them to open space on your own board, or delete them.
 
 ## Example production package
 
