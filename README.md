@@ -84,9 +84,3 @@ The template board carries the Engineering Services logo, "Rizwan Isa" and "Engi
 ## Licence
 
 MIT. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
-
----
-
-**Need a custom board or firmware? Engineering Services — [rizwan-isa.github.io](https://rizwan-isa.github.io)**
-
-Schematic capture, multilayer KiCad PCB layout, JLCPCB DFM review and turnkey BOM/CPL packages, and embedded firmware for ESP32, STM32 and RP2040.
