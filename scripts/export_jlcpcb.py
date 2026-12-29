@@ -277,6 +277,11 @@ def main() -> int:
         m = re.search(pat, rpt.read_text(encoding="utf-8", errors="replace"))
         return m.group(1) if m else "see report"
 
+    erc_count = count(erc, r'ERC messages: (\d+)')
+    drc_count = count(drc, r'Found (\d+) DRC violations')
+    unconnected_count = count(drc, r'Found (\d+) unconnected pads')
+    footprint_count = count(drc, r'Found (\d+) Footprint errors')
+
     summary = [
         "",
         "Summary",
@@ -287,8 +292,8 @@ def main() -> int:
         f"  CPL placements: {n_cpl}  -> {cpl_path.name}",
         f"  DNP parts {'kept' if a.keep_dnp_in_bom else 'left out'}: {', '.join(sorted(dnp_parts, key=nat)) or 'none'}",
         f"  Parts without an LCSC number: {', '.join(sorted(missing, key=nat)) or 'none'}",
-        f"  ERC messages: {count(erc, r'ERC messages: (\d+)')}",
-        f"  DRC violations: {count(drc, r'Found (\d+) DRC violations')}; unconnected pads: {count(drc, r'Found (\d+) unconnected pads')}; footprint/parity issues: {count(drc, r'Found (\d+) Footprint errors')}",
+        f"  ERC messages: {erc_count}",
+        f"  DRC violations: {drc_count}; unconnected pads: {unconnected_count}; footprint/parity issues: {footprint_count}",
         "",
         "Before ordering: open the Gerber zip in the JLCPCB viewer, and check every CPL rotation and side in the JLCPCB assembly preview.",
     ]
