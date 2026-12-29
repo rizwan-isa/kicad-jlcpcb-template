@@ -1,0 +1,59 @@
+(version 1)
+# Engineering Services - JLCPCB design rules (1 oz copper, standard process)
+# Limits are taken from JLCPCB's published capabilities. They are deliberately
+# a little inside the absolute minimums so a passing DRC leaves margin.
+# Re-check https://jlcpcb.com/capabilities/pcb-capabilities before ordering.
+
+(rule "JLCPCB minimum track width"
+	(constraint track_width (min 0.127mm))
+)
+
+(rule "JLCPCB minimum clearance"
+	(constraint clearance (min 0.127mm))
+)
+
+(rule "JLCPCB copper to routed board edge"
+	(constraint edge_clearance (min 0.3mm))
+)
+
+(rule "JLCPCB via drill (preferred minimum 0.3 mm; 0.2 mm costs extra)"
+	(condition "A.Type == 'Via'")
+	(constraint hole_size (min 0.3mm))
+)
+
+(rule "JLCPCB via diameter"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.45mm))
+)
+
+(rule "JLCPCB via annular ring"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.075mm))
+)
+
+(rule "JLCPCB plated hole annular ring"
+	(condition "A.isPlated() && A.Type == 'Pad'")
+	(constraint annular_width (min 0.15mm))
+)
+
+(rule "JLCPCB hole to hole"
+	(constraint hole_to_hole (min 0.25mm))
+)
+
+(rule "JLCPCB silkscreen text height"
+	(constraint text_height (min 0.8mm))
+)
+
+(rule "JLCPCB silkscreen text thickness"
+	(constraint text_thickness (min 0.12mm))
+)
+
+(rule "Power nets need wider copper"
+	(condition "A.hasNetclass('Power')")
+	(constraint track_width (min 0.3mm))
+)
+
+(rule "High current nets"
+	(condition "A.hasNetclass('HighCurrent')")
+	(constraint track_width (min 0.8mm))
+)

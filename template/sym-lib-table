@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "es_symbols")(type "KiCad")(uri "${KIPRJMOD}/lib/es_symbols.kicad_sym")(options "")(descr "Engineering Services template symbols"))
+)

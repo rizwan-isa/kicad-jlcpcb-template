@@ -1,0 +1,20 @@
+name: JLCPCB production package
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    container: kicad/kicad:9.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Export template project
+        run: python3 scripts/export_jlcpcb.py template --out production
+      - name: Upload production package
+        uses: actions/upload-artifact@v4
+        with:
+          name: jlcpcb-production
+          path: production/

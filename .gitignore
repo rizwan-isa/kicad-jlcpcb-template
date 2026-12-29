@@ -1,0 +1,48 @@
+# KiCad local settings, caches and backups
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+*-save.kicad_sym
+*.lck
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl-bak
+*-bak
+
+# Generated fabrication and assembly outputs
+production/
+
+# Scratch verification and build outputs
+_verify/
+build/
+dist/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+.DS_Store
+Thumbs.db
